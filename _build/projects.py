@@ -226,13 +226,6 @@ PROJECTS = {
   <div class="stat"><b>50%</b><span>das iniciativas funcionam com orçamento de até R$ 10 mil por ano</span></div>
   <div class="stat"><b>60%</b><span>das iniciativas não têm ninguém dedicado à captação de recursos</span></div>
 </div>
-<h3>O que isso pede do design</h3>
-<ul>
-  <li><strong>Cadastro que não para no meio.</strong> Quase nove em cada dez perfis ficam incompletos depois da primeira etapa. Pedir a localização logo no início, explicando que ela serve para mostrar oportunidades do território da pessoa, e lembrar do que falta no próprio painel tende a recuperar mais cadastros do que uma etapa extra.</li>
-  <li><strong>A pessoa antes da iniciativa.</strong> Como quase todo mundo entra como pessoa, a página inicial precisa entregar cursos e oportunidades logo de cara, e o cadastro de iniciativa funciona melhor como um convite no momento certo do que como pré-requisito.</li>
-  <li><strong>Linguagem para quem não tem assessoria.</strong> Iniciativas pequenas, informais e sem alguém dedicado a captar recursos esbarram em CNPJ, documentos e editais difíceis de entender. Filtrar oportunidades que aceitam grupos sem CNPJ e explicar cada edital em linguagem simples, com a lista de documentos necessários, atacam as maiores dificuldades citadas.</li>
-  <li><strong>Experiência que se sustenta sozinha.</strong> Os cadastros chegam em ondas grandes. Com dezenas de milhares de pessoas entrando na mesma semana, cada tela precisa se explicar sem depender de suporte, e a maioria das pessoas cadastradas é adulta, com pouco tempo, o que reforça textos curtos e caminhos diretos.</li>
-</ul>
 """,
          "media": [
             ("img", "np-login.webp", "Notebook com a tela de entrada do Nós Periféricos: cartão de login com e-mail, senha, opção de entrar com o Google e link para cadastro, sobre a foto de uma comunidade", "A porta de entrada da plataforma: login com e-mail ou conta Google e acesso direto ao cadastro."),
