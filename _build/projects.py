@@ -11,9 +11,9 @@ PROJECTS = {
 "design-system-sigma": {
     "title": "Design System SIGMA",
     "client": "SUDEMA, Governo da Paraíba",
-    "card_line": "Biblioteca de interface do sistema de licenciamento ambiental da SUDEMA, com tokens, componentes e documentação.",
-    "summary": "Reestruturação da biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA: tokens em duas camadas, 37 componentes documentados e cores revisadas para o contraste AA.",
-    "lede": "A biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA-PB, revisada para ser a base de todos os produtos digitais da Superintendência: tokens, componentes e padrões de tela, com contraste dentro do WCAG AA.",
+    "card_line": "Design system criado do zero para o sistema de licenciamento ambiental da SUDEMA, com tokens, componentes e documentação.",
+    "summary": "Design system criado do zero para o SIGMA, o sistema de licenciamento ambiental da SUDEMA, junto com o redesenho de módulos existentes e a criação de módulos novos: tokens em duas camadas, 37 componentes documentados e contraste AA.",
+    "lede": "O SIGMA, o sistema de licenciamento ambiental da SUDEMA-PB, tinha telas e um CSS, mas não tinha um design system. Criei um do zero enquanto redesenhava módulos existentes e desenhava módulos novos: tokens, componentes, documentação e padrões de tela, com contraste dentro do WCAG AA.",
     "tags": ["Design System", "Acessibilidade", "Figma", "Governo"],
     "cover": "cover-ds-sigma.webp",
     "cover_alt": "Capa do Design System SIGMA v2, com 111 variáveis, 37 componentes e contraste AA, ao lado de uma amostra de botões, tags de status, abas, card de processo e alerta",
@@ -26,22 +26,21 @@ PROJECTS = {
         ("Ferramenta", "Figma"),
     ],
     "resumo": [
-        ("Problema", "A biblioteca do SIGMA tinha cores soltas, nomes como “Component 1” e “Property 1”, duas fontes diferentes e combinações de cor reprovadas no contraste, o que gerava telas inconsistentes e retrabalho entre design e desenvolvimento."),
-        ("Meu papel", "Revisei e reestruturei a biblioteca: tokens, componentes, documentação de uso e um registro de tudo o que mudou para o time de desenvolvimento."),
+        ("Problema", "O SIGMA tinha telas desenhadas e um CSS, mas não um design system. Cada módulo redesenhado ou criado partia do zero, sem uma fonte única de cores, componentes e regras de uso para design e desenvolvimento."),
+        ("Meu papel", "Criei o design system do zero, ao mesmo tempo em que redesenhava módulos existentes e desenhava módulos novos. Depois, revisei a minha primeira versão com foco em acessibilidade e registrei cada mudança para o desenvolvimento."),
         ("Resultado", "Versão 2 com 111 variáveis, 37 componentes documentados, todas as cores de texto e controle dentro do WCAG AA e uma única fonte para desktop e mobile."),
     ],
     "blocks": [
         {"title": "Contexto", "html": """
-<p>O SIGMA é o sistema de licenciamento ambiental da SUDEMA, usado por técnicos, gestores, empreendedores e consultores. Ele tem dezenas de módulos, como a Pauta de Trabalho, o processo, as condicionantes e as solicitações, e se conecta a outros produtos da Superintendência, como o Cadastro Técnico Estadual e o app Sudema+.</p>
-<p>Com o sistema crescendo módulo a módulo, a biblioteca de interface precisava deixar de ser um conjunto de peças soltas e passar a funcionar como uma fonte única para todos esses produtos.</p>
+<p>O SIGMA é o sistema de licenciamento ambiental da SUDEMA, usado por técnicos, gestores, empreendedores e consultores. Ele tem dezenas de módulos, como a Pauta de Trabalho, o processo, as condicionantes e a consulta de processos, e se conecta a outros produtos da Superintendência, como o Cadastro Técnico Estadual e o app Sudema+.</p>
+<p>Na SUDEMA, venho redesenhando módulos existentes do SIGMA e desenhando módulos novos. O design system nasceu junto com esse trabalho, para que cada tela nova partisse da mesma base.</p>
 """},
         {"title": "Problema", "html": """
-<p>Ao redesenhar novos módulos, eu esbarrava sempre nos mesmos problemas da biblioteca antiga:</p>
+<p>Antes, a única referência visual do SIGMA eram as telas já desenhadas e o CSS do sistema. Não havia um design system:</p>
 <ul>
-  <li>Cores aplicadas direto nos componentes, sem tokens, e tons parecidos repetidos com valores diferentes, como três cinzas quase iguais no menu e na busca.</li>
-  <li>Combinações reprovadas no contraste: o botão verde de sucesso tinha 2,69:1 com o texto branco, e a tag “Aprovado”, 2,46:1.</li>
-  <li>Componentes chamados “Component 1”, propriedades “Property 1” e ícones com nomes como “arrow &gt;”, difíceis de encontrar e de explicar para o desenvolvimento.</li>
-  <li>Os estilos de texto do mobile em Lato e os do desktop em Montserrat.</li>
+  <li>Não existia uma fonte única de cores, tipografia e componentes compartilhada entre design e desenvolvimento.</li>
+  <li>Cada módulo redesenhado ou criado precisava recriar botões, campos, tabelas e estados, o que gerava diferenças entre telas e retrabalho.</li>
+  <li>Não havia regras de uso: quando usar cada botão, como mostrar um status, como montar um filtro.</li>
 </ul>
 """},
         {"title": "O que construí", "html": """
@@ -52,21 +51,24 @@ PROJECTS = {
             ("img", "ds-cores.webp", "Guia de cores do Design System SIGMA: paleta de primitivas em azul, neutros, verde, vermelho, amarelo e laranja, e tokens de uso para fundo, texto, borda, ação, status, ícone e natureza do processo", "Paleta de primitivas e tokens de uso."),
          ]},
         {"title": "Componentes documentados", "html": """
-<p>Cada componente tem nome e propriedades em português, quando usar, as propriedades disponíveis e um exemplo de “faça” e “evite”. O botão, por exemplo, ganhou as propriedades Estilo, Cor e Estado, com 28 variantes, e a regra de ter no máximo uma ação principal por área.</p>
-<p>Além de corrigir os componentes que já existiam, criei os que faltavam para os módulos novos: checkbox com estado indeterminado, radio, toggle, seletor Incluir/Excluir para filtros, alerta, tooltip, estado vazio, abas, breadcrumb, paginação, tabela, chips de filtro e de anexo, card de processo, item de histórico e modal.</p>
+<p>Cada componente tem nome e propriedades em português, quando usar, as propriedades disponíveis e um exemplo de “faça” e “evite”. O botão, por exemplo, tem as propriedades Estilo, Cor e Estado, com 28 variantes, e a regra de ter no máximo uma ação principal por área.</p>
+<p>Os componentes nasceram das necessidades reais dos módulos que eu estava redesenhando e criando, como o checkbox com estado indeterminado, radio, toggle, seletor Incluir/Excluir para filtros, alerta, tooltip, estado vazio, abas, breadcrumb, paginação, tabela, chips de filtro e de anexo, card de processo, item de histórico e modal.</p>
 """,
          "media": [
             ("img", "ds-botao.webp", "Documentação do componente Botão: quando usar, propriedades, as variantes de estilo, cor e estado, e exemplos de faça e evite", "Documentação do Botão, com variantes e exemplos de uso."),
          ]},
-        {"title": "Decisões", "html": """
+        {"title": "Revisão da primeira versão", "html": """
+<p>Antes de entregar a biblioteca para o desenvolvimento usar como referência, fiz uma auditoria da minha primeira versão. Encontrei combinações de cor reprovadas no contraste, como o botão verde de sucesso, com 2,69:1 sobre o texto branco, componentes com nomes genéricos como “Component 1” e os estilos de texto do mobile em uma fonte diferente da do desktop. A versão 2 corrigiu tudo isso.</p>
 <h3>Editar os componentes no lugar</h3>
-<p>Em vez de criar uma biblioteca nova, editei os componentes existentes. Assim, as telas que já usavam a biblioteca recebem as mudanças ao aceitar a atualização, sem ninguém precisar trocar componente por componente.</p>
+<p>Em vez de criar uma biblioteca nova, editei os componentes da primeira versão. Assim, as telas que já usavam a biblioteca recebem as mudanças ao aceitar a atualização, sem ninguém precisar trocar componente por componente.</p>
 <h3>Corrigir o contraste com a própria paleta</h3>
 <p>Nenhuma cor da identidade foi removida. Onde o contraste não passava, troquei o uso por um tom mais escuro da mesma cor e criei só os tons que faltavam, como o laranja 400 para texto de alerta. O texto do botão de sucesso foi de 2,69:1 para 5,40:1, e o da tag “Em análise”, de 2,65:1 para 5,26:1.</p>
+<h3>Nomes em português e uma fonte só</h3>
+<p>Componentes, propriedades e 56 ícones ganharam nomes em português e descritivos, e toda a tipografia passou a usar Montserrat, no desktop e no mobile.</p>
 <h3>Registrar cada mudança</h3>
 <p>Toda alteração ficou numa página de registro, com o valor anterior, o novo e o motivo, para o time de desenvolvimento conferir antes de atualizar o CSS.</p>
 <h3>Manter o que é antigo, marcado como obsoleto</h3>
-<p>O botão e os modais antigos continuam na biblioteca, com aviso para não usar. Apagar quebraria telas que ainda dependem deles.</p>
+<p>O botão e os modais que reproduzem as telas antigas do sistema continuam na biblioteca, com aviso para não usar. Apagar quebraria telas que ainda dependem deles.</p>
 """,
          "media": [
             ("img", "ds-registro.webp", "Tabela do registro de alterações com as cores remapeadas por acessibilidade: onde, valor antes, valor depois e o motivo, com o contraste antes e depois", "Parte do registro de alterações: cores remapeadas por acessibilidade."),
