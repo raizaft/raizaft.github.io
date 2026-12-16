@@ -73,20 +73,6 @@ PROJECTS = {
          "media": [
             ("img", "ds-registro.webp", "Tabela do registro de alterações com as cores remapeadas por acessibilidade: onde, valor antes, valor depois e o motivo, com o contraste antes e depois", "Parte do registro de alterações: cores remapeadas por acessibilidade."),
          ]},
-        {"title": "Na tela", "html": """
-<p>Para mostrar os componentes juntos, montei um padrão de tela com a Pauta de Trabalho: menu lateral, barra superior, cabeçalho de página, alerta, abas com contador, filtros com o seletor Incluir/Excluir, chips dos filtros aplicados, tabela, paginação e a legenda de natureza dos processos. Os dados da tela são fictícios.</p>
-""",
-         "media": [
-            ("img", "ds-tela.webp", "Tela de exemplo da Pauta de Trabalho montada com os componentes do design system, com dados fictícios", "Padrão de tela da Pauta de Trabalho, montado só com componentes da biblioteca."),
-         ]},
-        {"title": "Próximos passos", "html": """
-<ul>
-  <li>Conferir com o desenvolvimento os pontos que dependem do código, como o verde 100 usado no CSS.</li>
-  <li>Avaliar uma borda mais forte nos campos, que hoje tem 1,5:1 com o fundo, abaixo do mínimo de 3:1 para controles.</li>
-  <li>Normalizar os ícones em um único vetor, para que a cor não se perca ao trocar um ícone.</li>
-  <li>Criar o modo escuro, que a estrutura de tokens já comporta.</li>
-</ul>
-"""},
     ],
 },
 
