@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design System SIGMA — Raiza Tomazoni</title>
+<meta name="description" content="Reestruturação da biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA: tokens em duas camadas, 37 componentes documentados e cores revisadas para o contraste AA.">
+<meta property="og:title" content="Design System SIGMA — Raiza Tomazoni">
+<meta property="og:description" content="Reestruturação da biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA: tokens em duas camadas, 37 componentes documentados e cores revisadas para o contraste AA.">
+<meta property="og:image" content="../assets/img/cover-ds-sigma.webp?v=fcbbbf19">
+<meta name="theme-color" content="#f3f4f5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Inter:opsz,wght@14..32,400..700&family=Quicksand:wght@400..700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=1797438415">
+<script>(function(){var d=document.documentElement;d.classList.add('js');var t=null;try{t=localStorage.getItem('tema')}catch(e){}if(t!=='dark')t='light';d.setAttribute('data-theme',t);document.querySelector('meta[name=theme-color]').setAttribute('content',t==='dark'?'#0e0f11':'#f3f4f5')})()</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav"><div class="wrap">
+  <a class="nav__name" href="../index.html">Raiza Tomazoni</a>
+  <div class="nav__right"><nav aria-label="Principal"><ul>
+    <li><a class="u" href="../index.html#projetos">Projetos</a></li>
+    <li><a class="u" href="../index.html#sobre">Sobre</a></li>
+    <li><a class="u" href="../index.html#contato">Contato</a></li>
+  </ul></nav>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Mudar para modo escuro"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button></div>
+</div></header>
+<main id="conteudo">
+
+<section class="case-hero"><div class="wrap">
+  <a class="back" href="../index.html#projetos"><span aria-hidden="true">←</span> Voltar para projetos</a>
+  <h1 data-load><span class="line"><span>Design System SIGMA</span></span></h1>
+  <div class="case-hero__row">
+    <p class="lede" data-reveal>A biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA-PB, revisada para ser a base de todos os produtos digitais da Superintendência: tokens, componentes e padrões de tela, com contraste dentro do WCAG AA.</p>
+    <div data-reveal><div class="share" data-share data-share-text="Design System SIGMA — estudo de caso de Raiza Tomazoni"><span class="share__label">Compartilhar projeto</span><div class="share__btns"><button class="share__btn share__native" type="button" data-share-native aria-label="Compartilhar" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button><a class="share__btn" data-share-wa href="#" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a><a class="share__btn" data-share-li href="#" target="_blank" rel="noopener" aria-label="Compartilhar no LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.75Z"/></svg></a><button class="share__btn" type="button" data-share-copy aria-label="Copiar link"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button><span class="share__ok" role="status" aria-live="polite"></span></div></div></div>
+  </div>
+  <dl class="meta" data-reveal><div><dt>Papel</dt><dd>UX/UI Designer</dd></div><div><dt>Cliente</dt><dd>SUDEMA-PB</dd></div><div><dt>Ano</dt><dd>2026</dd></div><div><dt>Ferramenta</dt><dd>Figma</dd></div></dl>
+</div></section>
+<div class="wrap case-cover"><div class="case-cover__frame" data-reveal="clip"><img src="../assets/img/ds-capa.webp?v=3384d360" alt="Capa do Design System SIGMA v2, com 111 variáveis, 37 componentes e contraste AA, ao lado de uma amostra de botões, tags de status, abas, card de processo e alerta"></div></div>
+<div class="wrap">
+<section class="block"><h2 data-reveal>Resumo</h2><div class="block__body" data-reveal><dl class="resumo"><div><dt>Problema</dt><dd>A biblioteca do SIGMA tinha cores soltas, nomes como “Component 1” e “Property 1”, duas fontes diferentes e combinações de cor reprovadas no contraste, o que gerava telas inconsistentes e retrabalho entre design e desenvolvimento.</dd></div><div><dt>Meu papel</dt><dd>Revisei e reestruturei a biblioteca: tokens, componentes, documentação de uso e um registro de tudo o que mudou para o time de desenvolvimento.</dd></div><div><dt>Resultado</dt><dd>Versão 2 com 111 variáveis, 37 componentes documentados, todas as cores de texto e controle dentro do WCAG AA e uma única fonte para desktop e mobile.</dd></div></dl></div></section><section class="block"><h2 data-reveal>Contexto</h2><div class="block__body" data-reveal>
+<p>O SIGMA é o sistema de licenciamento ambiental da SUDEMA, usado por técnicos, gestores, empreendedores e consultores. Ele tem dezenas de módulos, como a Pauta de Trabalho, o processo, as condicionantes e as solicitações, e se conecta a outros produtos da Superintendência, como o Cadastro Técnico Estadual e o app Sudema+.</p>
+<p>Com o sistema crescendo módulo a módulo, a biblioteca de interface precisava deixar de ser um conjunto de peças soltas e passar a funcionar como uma fonte única para todos esses produtos.</p>
+</div></section><section class="block"><h2 data-reveal>Problema</h2><div class="block__body" data-reveal>
+<p>Ao redesenhar novos módulos, eu esbarrava sempre nos mesmos problemas da biblioteca antiga:</p>
+<ul>
+  <li>Cores aplicadas direto nos componentes, sem tokens, e tons parecidos repetidos com valores diferentes, como três cinzas quase iguais no menu e na busca.</li>
+  <li>Combinações reprovadas no contraste: o botão verde de sucesso tinha 2,69:1 com o texto branco, e a tag “Aprovado”, 2,46:1.</li>
+  <li>Componentes chamados “Component 1”, propriedades “Property 1” e ícones com nomes como “arrow &gt;”, difíceis de encontrar e de explicar para o desenvolvimento.</li>
+  <li>Os estilos de texto do mobile em Lato e os do desktop em Montserrat.</li>
+</ul>
+</div></section><section class="block"><h2 data-reveal>O que construí</h2><div class="block__body" data-reveal>
+<h3>Tokens em duas camadas</h3>
+<p>As cores ficaram organizadas em Primitivas, a paleta com valores fixos, e Tokens, que dizem para que cada cor serve: fundo, texto, borda, ação, status, ícone e natureza do processo. Os componentes usam só os Tokens. Assim, uma mudança de paleta ou um futuro modo escuro se propaga sem retrabalho. Espaçamentos, raios, bordas e tamanhos de fonte também viraram variáveis, todas com o nome CSS correspondente, como <code>var(--acao-primaria)</code>.</p>
+</div></section><figure class="figure" data-reveal><a class="figure__frame" href="../assets/img/ds-cores.webp?v=c44f47e6" target="_blank" rel="noopener" data-cursor="Ampliar"><img src="../assets/img/ds-cores.webp?v=c44f47e6" alt="Guia de cores do Design System SIGMA: paleta de primitivas em azul, neutros, verde, vermelho, amarelo e laranja, e tokens de uso para fundo, texto, borda, ação, status, ícone e natureza do processo" loading="lazy"></a><figcaption>Paleta de primitivas e tokens de uso.</figcaption></figure><section class="block"><h2 data-reveal>Componentes documentados</h2><div class="block__body" data-reveal>
+<p>Cada componente tem nome e propriedades em português, quando usar, as propriedades disponíveis e um exemplo de “faça” e “evite”. O botão, por exemplo, ganhou as propriedades Estilo, Cor e Estado, com 28 variantes, e a regra de ter no máximo uma ação principal por área.</p>
+<p>Além de corrigir os componentes que já existiam, criei os que faltavam para os módulos novos: checkbox com estado indeterminado, radio, toggle, seletor Incluir/Excluir para filtros, alerta, tooltip, estado vazio, abas, breadcrumb, paginação, tabela, chips de filtro e de anexo, card de processo, item de histórico e modal.</p>
+</div></section><figure class="figure" data-reveal><a class="figure__frame" href="../assets/img/ds-botao.webp?v=a3f53593" target="_blank" rel="noopener" data-cursor="Ampliar"><img src="../assets/img/ds-botao.webp?v=a3f53593" alt="Documentação do componente Botão: quando usar, propriedades, as variantes de estilo, cor e estado, e exemplos de faça e evite" loading="lazy"></a><figcaption>Documentação do Botão, com variantes e exemplos de uso.</figcaption></figure><section class="block"><h2 data-reveal>Decisões</h2><div class="block__body" data-reveal>
+<h3>Editar os componentes no lugar</h3>
+<p>Em vez de criar uma biblioteca nova, editei os componentes existentes. Assim, as telas que já usavam a biblioteca recebem as mudanças ao aceitar a atualização, sem ninguém precisar trocar componente por componente.</p>
+<h3>Corrigir o contraste com a própria paleta</h3>
+<p>Nenhuma cor da identidade foi removida. Onde o contraste não passava, troquei o uso por um tom mais escuro da mesma cor e criei só os tons que faltavam, como o laranja 400 para texto de alerta. O texto do botão de sucesso foi de 2,69:1 para 5,40:1, e o da tag “Em análise”, de 2,65:1 para 5,26:1.</p>
+<h3>Registrar cada mudança</h3>
+<p>Toda alteração ficou numa página de registro, com o valor anterior, o novo e o motivo, para o time de desenvolvimento conferir antes de atualizar o CSS.</p>
+<h3>Manter o que é antigo, marcado como obsoleto</h3>
+<p>O botão e os modais antigos continuam na biblioteca, com aviso para não usar. Apagar quebraria telas que ainda dependem deles.</p>
+</div></section><figure class="figure" data-reveal><a class="figure__frame" href="../assets/img/ds-registro.webp?v=ab3f46bd" target="_blank" rel="noopener" data-cursor="Ampliar"><img src="../assets/img/ds-registro.webp?v=ab3f46bd" alt="Tabela do registro de alterações com as cores remapeadas por acessibilidade: onde, valor antes, valor depois e o motivo, com o contraste antes e depois" loading="lazy"></a><figcaption>Parte do registro de alterações: cores remapeadas por acessibilidade.</figcaption></figure><section class="block"><h2 data-reveal>Na tela</h2><div class="block__body" data-reveal>
+<p>Para mostrar os componentes juntos, montei um padrão de tela com a Pauta de Trabalho: menu lateral, barra superior, cabeçalho de página, alerta, abas com contador, filtros com o seletor Incluir/Excluir, chips dos filtros aplicados, tabela, paginação e a legenda de natureza dos processos. Os dados da tela são fictícios.</p>
+</div></section><figure class="figure" data-reveal><a class="figure__frame" href="../assets/img/ds-tela.webp?v=27d30116" target="_blank" rel="noopener" data-cursor="Ampliar"><img src="../assets/img/ds-tela.webp?v=27d30116" alt="Tela de exemplo da Pauta de Trabalho montada com os componentes do design system, com dados fictícios" loading="lazy"></a><figcaption>Padrão de tela da Pauta de Trabalho, montado só com componentes da biblioteca.</figcaption></figure><section class="block"><h2 data-reveal>Próximos passos</h2><div class="block__body" data-reveal>
+<ul>
+  <li>Conferir com o desenvolvimento os pontos que dependem do código, como o verde 100 usado no CSS.</li>
+  <li>Avaliar uma borda mais forte nos campos, que hoje tem 1,5:1 com o fundo, abaixo do mínimo de 3:1 para controles.</li>
+  <li>Normalizar os ícones em um único vetor, para que a cor não se perca ao trocar um ícone.</li>
+  <li>Criar o modo escuro, que a estrutura de tokens já comporta.</li>
+</ul>
+</div></section>
+
+<a class="next" href="rangout.html"><span class="next__in"><span><span class="next__label">Próximo projeto</span><span class="next__name">Rangout</span></span><span class="next__arrow" aria-hidden="true">→</span></span></a>
+</div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span>© <span id="ano">2026</span> Raiza Tomazoni</span>
+  <a class="u" href="https://www.linkedin.com/in/raizatomazoni/" target="_blank" rel="noopener">linkedin.com/in/raizatomazoni</a>
+</div></footer>
+<script src="../assets/js/main.js?v=1797438415" defer></script>
+<script data-goatcounter="https://raizatomazoni.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

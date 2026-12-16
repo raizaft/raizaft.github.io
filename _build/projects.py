@@ -2,10 +2,155 @@
 
 from styleguides import STYLE_GUIDE_RANGOUT, STYLE_GUIDE_VITRA
 
-FEATURED = ["nos-perifericos", "rangout", "cte"]
-MORE = ["vitra", "labrua", "sudema-mais", "mapa-das-periferias"]
+FEATURED = ["nos-perifericos", "design-system-sigma", "rangout", "cte"]
+MORE = ["vitra", "sudema-mais", "labrua", "mapa-das-periferias", "portfolio-ia"]
 
 PROJECTS = {
+
+# ————————————————————————————————————————————————————————————————
+"design-system-sigma": {
+    "title": "Design System SIGMA",
+    "client": "SUDEMA, Governo da Paraíba",
+    "card_line": "Biblioteca de interface do sistema de licenciamento ambiental da SUDEMA, com tokens, componentes e documentação.",
+    "summary": "Reestruturação da biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA: tokens em duas camadas, 37 componentes documentados e cores revisadas para o contraste AA.",
+    "lede": "A biblioteca de interface do SIGMA, o sistema de licenciamento ambiental da SUDEMA-PB, revisada para ser a base de todos os produtos digitais da Superintendência: tokens, componentes e padrões de tela, com contraste dentro do WCAG AA.",
+    "tags": ["Design System", "Acessibilidade", "Figma", "Governo"],
+    "cover": "cover-ds-sigma.webp",
+    "cover_alt": "Capa do Design System SIGMA v2, com 111 variáveis, 37 componentes e contraste AA, ao lado de uma amostra de botões, tags de status, abas, card de processo e alerta",
+    "case_cover": "ds-capa.webp",
+    "case_cover_alt": "Capa do Design System SIGMA v2, com 111 variáveis, 37 componentes e contraste AA, ao lado de uma amostra de botões, tags de status, abas, card de processo e alerta",
+    "meta": [
+        ("Papel", "UX/UI Designer"),
+        ("Cliente", "SUDEMA-PB"),
+        ("Ano", "2026"),
+        ("Ferramenta", "Figma"),
+    ],
+    "resumo": [
+        ("Problema", "A biblioteca do SIGMA tinha cores soltas, nomes como “Component 1” e “Property 1”, duas fontes diferentes e combinações de cor reprovadas no contraste, o que gerava telas inconsistentes e retrabalho entre design e desenvolvimento."),
+        ("Meu papel", "Revisei e reestruturei a biblioteca: tokens, componentes, documentação de uso e um registro de tudo o que mudou para o time de desenvolvimento."),
+        ("Resultado", "Versão 2 com 111 variáveis, 37 componentes documentados, todas as cores de texto e controle dentro do WCAG AA e uma única fonte para desktop e mobile."),
+    ],
+    "blocks": [
+        {"title": "Contexto", "html": """
+<p>O SIGMA é o sistema de licenciamento ambiental da SUDEMA, usado por técnicos, gestores, empreendedores e consultores. Ele tem dezenas de módulos, como a Pauta de Trabalho, o processo, as condicionantes e as solicitações, e se conecta a outros produtos da Superintendência, como o Cadastro Técnico Estadual e o app Sudema+.</p>
+<p>Com o sistema crescendo módulo a módulo, a biblioteca de interface precisava deixar de ser um conjunto de peças soltas e passar a funcionar como uma fonte única para todos esses produtos.</p>
+"""},
+        {"title": "Problema", "html": """
+<p>Ao redesenhar novos módulos, eu esbarrava sempre nos mesmos problemas da biblioteca antiga:</p>
+<ul>
+  <li>Cores aplicadas direto nos componentes, sem tokens, e tons parecidos repetidos com valores diferentes, como três cinzas quase iguais no menu e na busca.</li>
+  <li>Combinações reprovadas no contraste: o botão verde de sucesso tinha 2,69:1 com o texto branco, e a tag “Aprovado”, 2,46:1.</li>
+  <li>Componentes chamados “Component 1”, propriedades “Property 1” e ícones com nomes como “arrow &gt;”, difíceis de encontrar e de explicar para o desenvolvimento.</li>
+  <li>Os estilos de texto do mobile em Lato e os do desktop em Montserrat.</li>
+</ul>
+"""},
+        {"title": "O que construí", "html": """
+<h3>Tokens em duas camadas</h3>
+<p>As cores ficaram organizadas em Primitivas, a paleta com valores fixos, e Tokens, que dizem para que cada cor serve: fundo, texto, borda, ação, status, ícone e natureza do processo. Os componentes usam só os Tokens. Assim, uma mudança de paleta ou um futuro modo escuro se propaga sem retrabalho. Espaçamentos, raios, bordas e tamanhos de fonte também viraram variáveis, todas com o nome CSS correspondente, como <code>var(--acao-primaria)</code>.</p>
+""",
+         "media": [
+            ("img", "ds-cores.webp", "Guia de cores do Design System SIGMA: paleta de primitivas em azul, neutros, verde, vermelho, amarelo e laranja, e tokens de uso para fundo, texto, borda, ação, status, ícone e natureza do processo", "Paleta de primitivas e tokens de uso."),
+         ]},
+        {"title": "Componentes documentados", "html": """
+<p>Cada componente tem nome e propriedades em português, quando usar, as propriedades disponíveis e um exemplo de “faça” e “evite”. O botão, por exemplo, ganhou as propriedades Estilo, Cor e Estado, com 28 variantes, e a regra de ter no máximo uma ação principal por área.</p>
+<p>Além de corrigir os componentes que já existiam, criei os que faltavam para os módulos novos: checkbox com estado indeterminado, radio, toggle, seletor Incluir/Excluir para filtros, alerta, tooltip, estado vazio, abas, breadcrumb, paginação, tabela, chips de filtro e de anexo, card de processo, item de histórico e modal.</p>
+""",
+         "media": [
+            ("img", "ds-botao.webp", "Documentação do componente Botão: quando usar, propriedades, as variantes de estilo, cor e estado, e exemplos de faça e evite", "Documentação do Botão, com variantes e exemplos de uso."),
+         ]},
+        {"title": "Decisões", "html": """
+<h3>Editar os componentes no lugar</h3>
+<p>Em vez de criar uma biblioteca nova, editei os componentes existentes. Assim, as telas que já usavam a biblioteca recebem as mudanças ao aceitar a atualização, sem ninguém precisar trocar componente por componente.</p>
+<h3>Corrigir o contraste com a própria paleta</h3>
+<p>Nenhuma cor da identidade foi removida. Onde o contraste não passava, troquei o uso por um tom mais escuro da mesma cor e criei só os tons que faltavam, como o laranja 400 para texto de alerta. O texto do botão de sucesso foi de 2,69:1 para 5,40:1, e o da tag “Em análise”, de 2,65:1 para 5,26:1.</p>
+<h3>Registrar cada mudança</h3>
+<p>Toda alteração ficou numa página de registro, com o valor anterior, o novo e o motivo, para o time de desenvolvimento conferir antes de atualizar o CSS.</p>
+<h3>Manter o que é antigo, marcado como obsoleto</h3>
+<p>O botão e os modais antigos continuam na biblioteca, com aviso para não usar. Apagar quebraria telas que ainda dependem deles.</p>
+""",
+         "media": [
+            ("img", "ds-registro.webp", "Tabela do registro de alterações com as cores remapeadas por acessibilidade: onde, valor antes, valor depois e o motivo, com o contraste antes e depois", "Parte do registro de alterações: cores remapeadas por acessibilidade."),
+         ]},
+        {"title": "Na tela", "html": """
+<p>Para mostrar os componentes juntos, montei um padrão de tela com a Pauta de Trabalho: menu lateral, barra superior, cabeçalho de página, alerta, abas com contador, filtros com o seletor Incluir/Excluir, chips dos filtros aplicados, tabela, paginação e a legenda de natureza dos processos. Os dados da tela são fictícios.</p>
+""",
+         "media": [
+            ("img", "ds-tela.webp", "Tela de exemplo da Pauta de Trabalho montada com os componentes do design system, com dados fictícios", "Padrão de tela da Pauta de Trabalho, montado só com componentes da biblioteca."),
+         ]},
+        {"title": "Próximos passos", "html": """
+<ul>
+  <li>Conferir com o desenvolvimento os pontos que dependem do código, como o verde 100 usado no CSS.</li>
+  <li>Avaliar uma borda mais forte nos campos, que hoje tem 1,5:1 com o fundo, abaixo do mínimo de 3:1 para controles.</li>
+  <li>Normalizar os ícones em um único vetor, para que a cor não se perca ao trocar um ícone.</li>
+  <li>Criar o modo escuro, que a estrutura de tokens já comporta.</li>
+</ul>
+"""},
+    ],
+},
+
+# ————————————————————————————————————————————————————————————————
+"portfolio-ia": {
+    "title": "Este portfólio, feito com IA",
+    "client": "Projeto pessoal",
+    "card_line": "Como desenhei e publiquei este site com o Claude Code: o que pedi, o que saiu errado e como ajustei.",
+    "summary": "Como desenhei e publiquei este site com o Claude Code, do domínio ao modo escuro.",
+    "lede": "Este site foi construído em conversa com o Claude Code, uma IA que escreve e publica código. Eu defini a direção, revisei cada versão e decidi o que mudar. Aqui conto o que funcionou, o que saiu errado e o que aprendi sobre usar IA no processo de design.",
+    "tags": ["IA", "Prototipação", "Front-end"],
+    "cover": "cover-portfolio-ia.webp",
+    "cover_alt": "Página inicial deste portfólio no computador e no celular",
+    "case_cover": "portfolio-ia-capa.webp",
+    "case_cover_alt": "Página inicial deste portfólio no computador e no celular",
+    "live": ("https://raizatomazoni.com.br", "raizatomazoni.com.br"),
+    "live_label": "Você está nele",
+    "meta": [
+        ("Papel", "Design e direção do código com IA"),
+        ("Ferramentas", "Claude Code, Python, GitHub Pages"),
+        ("Ano", "2026"),
+        ("Custo", "Só o domínio, cerca de R$ 40 por ano"),
+    ],
+    "resumo": [
+        ("Problema", "Meu portfólio antigo ficava numa ferramenta de terceiros, sem domínio próprio e difícil de atualizar. Eu queria um site meu, gratuito para hospedar e que eu mesma pudesse manter."),
+        ("Meu papel", "Direção de design, conteúdo e revisão. O Claude Code escreveu o código a partir dos meus pedidos e publicou cada versão."),
+        ("Resultado", "Site no ar com domínio próprio, nove projetos, modo claro e escuro, botões de compartilhamento e estatísticas de visita sem cookies."),
+    ],
+    "blocks": [
+        {"title": "Como funcionou", "html": """
+<p>O trabalho foi em ciclos curtos. Eu pedia uma mudança em texto ou mandava um print marcado, o Claude Code alterava o código, gerava uma prévia ou publicava, e eu conferia no computador e no celular antes do próximo pedido.</p>
+<p>Por baixo, o site é simples de manter: o conteúdo de todos os projetos fica num único arquivo, e um script gera as páginas a partir dele. Para trocar uma imagem ou um texto, basta pedir.</p>
+<h3>O que eu decidi</h3>
+<ul>
+  <li>Direção visual: fundo cinza-claro, texto preto, Bricolage Grotesque condensada nos títulos e um único azul reservado para elementos, nunca para texto.</li>
+  <li>Hierarquia e ritmo: o que entra em destaque, a ordem dos projetos e o que sai de cada página.</li>
+  <li>Detalhes de interação, como a órbita azul em volta da foto, que gira com o mouse no computador e com a rolagem no celular.</li>
+  <li>Todo o conteúdo: cada estudo de caso foi revisado frase por frase.</li>
+</ul>
+"""},
+        {"title": "O que saiu errado e como ajustei", "html": """
+<h3>Afirmações que não eram verdade</h3>
+<p>Ao resumir meus projetos, a IA escreveu com segurança coisas que não aconteceram, como uma funcionalidade dada como implementada que nunca foi ao ar, e deixou aparecer o nome de um cliente que não podia ser citado. Passei a revisar cada afirmação contra o que de fato foi feito. Foi a lição mais importante: a IA escreve bem, mas quem responde pelo conteúdo sou eu.</p>
+<h3>Imagens deformadas</h3>
+<p>No carrossel do Sudema+, as telas apareciam esticadas: o código forçava todas a ficar com a altura da mais comprida. Notei no print, apontei o problema e a correção passou a manter a proporção de cada imagem.</p>
+<h3>Tamanhos que não batiam</h3>
+<p>A primeira grade da página inicial alternava colunas de larguras diferentes, então as capas dos projetos saíam de tamanhos diferentes. Pedi que todas tivessem o mesmo tamanho, para nenhum projeto parecer menos importante.</p>
+<h3>Iterações que não funcionaram</h3>
+<p>No topo da página, testamos números grandes, um convite para rolar e botões em posições diferentes. Algumas versões eu descartei logo na prévia. A IA tornou barato testar, mas escolher continuou sendo trabalho de design.</p>
+"""},
+        {"title": "O que a IA fez bem", "html": """
+<ul>
+  <li>Transformar pedidos em código funcionando em minutos, inclusive animações, modo escuro e compartilhamento.</li>
+  <li>Cuidar de detalhes técnicos que eu teria deixado passar, como o cache do navegador, o domínio no Registro.br e a versão otimizada das imagens.</li>
+  <li>Proteger dados: antes de publicar um print do app Sudema+ com dados pessoais reais, as informações foram borradas.</li>
+</ul>
+"""},
+        {"title": "Aprendizados", "html": """
+<ul>
+  <li>Pedidos específicos rendem resultados melhores: “alinhe pela base” funciona, “deixe mais bonito” não.</li>
+  <li>Prévias a cada mudança evitam acumular erros.</li>
+  <li>A IA acelera a execução, mas critério, conteúdo e decisões visuais continuam sendo responsabilidade de quem desenha.</li>
+</ul>
+"""},
+    ],
+},
 
 # ————————————————————————————————————————————————————————————————
 "nos-perifericos": {
@@ -26,6 +171,12 @@ PROJECTS = {
         ("Cliente", "Secretaria Nacional de Periferias"),
         ("Ano", "2025"),
         ("No ar", '<a href="https://nosperifericos.cidades.gov.br" target="_blank" rel="noopener">nosperifericos.cidades.gov.br</a>'),
+    ],
+    "resumo": [
+        ("Problema", "As iniciativas das periferias não tinham um lugar único para se cadastrar, encontrar editais, cursos e oportunidades do governo federal e se conectar entre si. A Secretaria dependia de processos manuais para divulgar ações e falar com as pessoas certas."),
+        ("Meu papel", "UX/UI Designer: pesquisa, personas, jornadas, arquitetura de informação e telas, do desktop ao celular."),
+        ("Time", "Produto, desenvolvimento, time de design e stakeholders da SNP, incluindo diretores e o Secretário Nacional de Periferias."),
+        ("Resultado", "Plataforma no ar, com 55 mil pessoas cadastradas e dados de uso que já orientam as próximas versões."),
     ],
     "blocks": [
         {"title": "O desafio", "html": """

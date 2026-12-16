@@ -279,6 +279,9 @@ def build_case(slug, nxt):
     d = PROJECTS[slug]
     meta = "".join(f"<div><dt>{e(k)}</dt><dd>{v}</dd></div>" for k, v in d["meta"])
     blocks = []
+    if d.get("resumo"):
+        rows = "".join(f"<div><dt>{e(k)}</dt><dd>{v}</dd></div>" for k, v in d["resumo"])
+        blocks.append(f'<section class="block"><h2 data-reveal>Resumo</h2><div class="block__body" data-reveal><dl class="resumo">{rows}</dl></div></section>')
     for b in d["blocks"]:
         media = "".join(render_media(m) for m in b.get("media", []))
         if b.get("sticky_img"):
