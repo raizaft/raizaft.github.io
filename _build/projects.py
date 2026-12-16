@@ -2,8 +2,8 @@
 
 from styleguides import STYLE_GUIDE_RANGOUT, STYLE_GUIDE_VITRA
 
-FEATURED = ["rangout", "vitra", "labrua"]
-MORE = ["nos-perifericos", "cte", "sudema-mais", "mapa-das-periferias"]
+FEATURED = ["nos-perifericos", "rangout", "cte"]
+MORE = ["vitra", "labrua", "sudema-mais", "mapa-das-periferias"]
 
 PROJECTS = {
 
@@ -110,7 +110,7 @@ PROJECTS = {
     "title": "Rangout",
     "client": "Startup social, trabalho voluntário",
     "summary": "Rede social para pessoas com restrições alimentares trocarem informação confiável, experiências e indicações de lugares seguros para comer. Da pesquisa ao protótipo de alta fidelidade e à identidade visual.",
-    "lede": "Uso do Design de Experiência do Usuário para identificar as necessidades de pessoas com restrições alimentares e criar uma rede social para compartilhar informações seguras e trocar experiências.",
+    "lede": "Uso do Design de Experiência do Usuário para identificar as necessidades de pessoas com restrições alimentares e criar uma rede social para compartilhar informações seguras e trocar experiências. Conduzi a pesquisa, o UX e a identidade visual do produto.",
     "tags": ["UX Research", "UX/UI Design", "Branding", "App"],
     "cover": "cover-rangout.webp",
     "cover_alt": "Três celulares com as telas de login, abertura e feed do Rangout, ao lado do logotipo",
@@ -138,12 +138,13 @@ PROJECTS = {
 </ul>
 """},
         {"title": "Modelo de negócio", "html": """
-<p>Para compreender e estruturar melhor o negócio, focamos no público-alvo. Para isso, usamos o Business Model Canvas.</p>
-<p>Em seguida, detalhamos as propostas de valor com o Value Proposition Canvas, uma ferramenta estratégica que ajuda a alinhar o produto às necessidades e desejos dos clientes.</p>
+<p>Para estruturar o negócio a partir do público-alvo, usamos o Business Model Canvas e, em seguida, o Value Proposition Canvas, para alinhar as propostas de valor às necessidades de quem vai usar o app.</p>
 """,
          "media": [
-            ("img", "rangout-bmc.webp", "Business Model Canvas do Rangout com parcerias, atividades, recursos, proposta de valor, relacionamento, canais, segmentos, custos e receitas", "Business Model Canvas."),
-            ("img", "rangout-vpc.webp", "Value Proposition Canvas relacionando a proposta de valor do Rangout ao perfil do cliente", "Value Proposition Canvas."),
+            ("pair", [
+                ("rangout-bmc.webp", "Business Model Canvas do Rangout com parcerias, atividades, recursos, proposta de valor, relacionamento, canais, segmentos, custos e receitas"),
+                ("rangout-vpc.webp", "Value Proposition Canvas relacionando a proposta de valor do Rangout ao perfil do cliente"),
+            ], "Business Model Canvas e Value Proposition Canvas do Rangout. Clique para ampliar."),
          ]},
         {"title": "Usuários", "html": """
 <p>Com base nos dados coletados na pesquisa, identificamos que os possíveis usuários do Rangout são pessoas de todos os gêneros, com idades entre 14 e 65 anos, que lidam com restrições alimentares diversas. A maioria dos entrevistados está na faixa entre 18 e 54 anos.</p>
@@ -355,26 +356,8 @@ PROJECTS = {
         {"title": "Solução", "html": """
 <p>A solução proposta é uma plataforma on-line integrada e intuitiva, que facilita o cadastro de atividades pelos empreendedores, simplifica a busca e o vínculo com consultores ambientais qualificados e oferece ferramentas de gerenciamento eficazes para todos os perfis de usuário.</p>
 """},
-        {"title": "Visão geral da experiência", "html": """
-<p>O CTE foi pensado e desenvolvido com uma abordagem centrada no usuário, priorizando a facilidade de uso, a clareza das informações e a eficiência nas interações.</p>
-<h3>Princípios de design</h3>
-<ul>
-  <li><b>Usabilidade:</b> o sistema foi projetado para ser intuitivo e fácil de usar, independentemente da familiaridade da pessoa com tecnologia. As interfaces foram simplificadas e organizadas de forma lógica, para que todos naveguem com confiança e sem esforço excessivo.</li>
-  <li><b>Clareza de informações:</b> um dos principais objetivos do CTE é oferecer informações claras e relevantes em todos os momentos. Da página inicial aos formulários de cadastro e gerenciamento, cada elemento da interface foi pensado para comunicar de forma concisa e compreensível.</li>
-  <li><b>Consistência:</b> as interfaces seguem um conjunto consistente de padrões de design, o que facilita a familiarização e a navegação em todo o sistema.</li>
-  <li><b>Feedback:</b> o sistema responde de forma clara e imediata a cada ação, para que o usuário saiba sempre o status das operações.</li>
-  <li><b>Suporte:</b> páginas de ajuda e formulários de dúvidas facilitam a comunicação entre usuários e equipe técnica.</li>
-</ul>
-"""},
-        {"title": "Componentes de interface", "html": """
-<ul>
-  <li><b>Navegação intuitiva:</b> estrutura clara e hierárquica, que facilita encontrar e acessar as diferentes funcionalidades.</li>
-  <li><b>Formulários amigáveis:</b> projetados com atenção especial à usabilidade, com descrições, exemplos, validação em tempo real e feedback para orientar o preenchimento.</li>
-  <li><b>Controles interativos:</b> botões, links e outros elementos interativos com destaque visual e comportamento consistente.</li>
-  <li><b>Feedback visual:</b> cores e ícones comunicam informações importantes e orientam o usuário em suas ações.</li>
-</ul>
-<h3>Responsividade</h3>
-<p>O sistema tem design responsivo e se adapta automaticamente a diferentes dispositivos e tamanhos de tela, garantindo uma experiência consistente no computador, no tablet e no celular.</p>
+        {"title": "Princípios e interface", "html": """
+<p>O CTE foi desenhado para ser fácil de usar por qualquer pessoa, independentemente da familiaridade com tecnologia, com foco em clareza das informações, consistência entre as telas, feedback imediato a cada ação e suporte por páginas de ajuda e formulário de dúvidas. Na interface, isso se traduz em navegação hierárquica, formulários com descrições, exemplos e validação em tempo real, controles com comportamento consistente, cores e ícones que orientam cada ação e um layout responsivo para computador, tablet e celular.</p>
 """},
         {"title": "Personas", "html": """
 <p>O CTE atende três perfis com objetivos e rotinas bem diferentes: a empreendedora que precisa se regularizar, o consultor que faz isso por vários clientes e o técnico que administra o sistema.</p>
@@ -512,6 +495,7 @@ PROJECTS = {
     "blocks": [
         {"title": "Contexto", "html": """
 <p>A SUDEMA atende dois públicos com necessidades bem diferentes: a população, que quer saber se uma praia está própria para banho ou fazer uma denúncia ambiental, e os empreendedores, que acompanham processos de licenciamento no SIGMA. O app centraliza esses serviços num só lugar.</p>
+<p>O Sudema+ faz parte do mesmo ecossistema do SIGMA, o sistema de licenciamento da SUDEMA, para o qual também desenhei o design system. A área SIGMA do app parte desses mesmos padrões, para que quem já usa o sistema web reconheça a linguagem no celular.</p>
 """},
         {"title": "O que desenhei", "html": """
 <p>Um app com quatro áreas fixas na barra inferior: início, notícias, balneabilidade e SIGMA. A prioridade foi organizar a informação com clareza e dar acesso rápido aos serviços principais.</p>

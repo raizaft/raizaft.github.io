@@ -14,7 +14,7 @@ FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
         '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800'
         '&family=Inter:opsz,wght@14..32,400..700&family=Quicksand:wght@400..700&family=Lato:wght@400;700&display=swap" rel="stylesheet">')
 
-MARQUEE = ["Design System", "Design de interfaces", "Pesquisa com usuários", "Design acessível", "Branding"]
+MARQUEE = ["Design System", "Design de interfaces", "Pesquisa com usuários", "Design acessível"]
 
 e = html.escape
 
@@ -104,6 +104,10 @@ def tags(items):
     return '<ul class="tags">' + "".join(f"<li>{e(t)}</li>" for t in items) + "</ul>"
 
 
+def role(d):
+    return e(dict(d['meta']).get('Papel', ''))
+
+
 def build_index():
     p = PROJECTS
     feats = []
@@ -115,6 +119,7 @@ def build_index():
       <div data-reveal>
         <h3 class="feature__title">{e(d['title'])}</h3>
         <p class="feature__text">{e(d['summary'])}</p>
+        <p class="feature__role">Meu papel: {role(d)}</p>
         {tags(d['tags'])}
         <span class="feature__more">Ver estudo de caso <i aria-hidden="true"></i></span>
       </div>
@@ -127,6 +132,7 @@ def build_index():
         <div class="card__media" data-cursor="Ver projeto"><img src="assets/img/{d['cover']}" alt="{e(d['cover_alt'])}" width="1600" height="900" loading="lazy"></div>
         <h3>{e(d['title'])}</h3>
         <p>{e(d['card_line'])}</p>
+        <p class="card__role">Meu papel: {role(d)}</p>
       </a>""")
     words = "".join(f"<span>{e(w)}</span>" for w in MARQUEE)
 
@@ -176,8 +182,9 @@ def build_index():
     <p>Sou formada em Arquitetura e Urbanismo e trago na bagagem do curso o hábito de começar pelo uso: quem vai passar por ali, com que pressa, com que dúvida. Hoje curso Sistemas para Internet e, com isso, tenho o olhar de quem constrói: entendo como uma interface vira código, desenho soluções que cabem no que o time consegue entregar e converso com quem desenvolve na mesma língua.</p>
     <p>No dia a dia, trabalho com pesquisa com usuários, testes de usabilidade, prototipagem de alta fidelidade e design systems, tanto em produtos novos quanto em produtos que já existem e precisam crescer.</p>
     <dl class="facts">
-      <div><dt>4</dt><dd>anos de experiência em design de produto</dd></div>
-      <div><dt>2</dt><dd>esferas de governo, federal e estadual</dd></div>
+      <div><dt>4+</dt><dd>anos de experiência em design de produto</dd></div>
+      <div><dt>55 mil</dt><dd>pessoas cadastradas no Nós Periféricos</dd></div>
+      <div><dt>3</dt><dd>perfis de usuário no CTE, um sistema com regras de negócio complexas</dd></div>
       <div><dt>3</dt><dd>áreas: arquitetura, tecnologia e design</dd></div>
     </dl>
     <blockquote class="quote">Há um gosto de vitória e encanto na condição de ser simples. Não é preciso muito para ser muito.<cite>Lina Bo Bardi</cite></blockquote>
@@ -211,9 +218,9 @@ def build_index():
     </ul>
     <h3 class="timeline__h">Ferramentas</h3>
     <ul class="skills skills--tools">
-      <li>Figma</li><li>Framer</li><li>Adobe XD</li><li>Balsamiq</li><li>Maze</li><li>Miro</li><li>Illustrator</li><li>Photoshop</li>
+      <li>Figma</li><li>Framer</li><li>Maze</li><li>Miro</li><li>Illustrator</li><li>Photoshop</li>
       <li>HTML, CSS e JavaScript</li><li>Bootstrap</li><li>SQL</li><li>Git</li><li>Claude Code</li>
-      <li>Notion</li><li>Jira</li><li>Confluence</li><li>Trello</li><li>ClickUp</li><li>Teams</li>
+      <li>Notion</li><li>Jira</li><li>Confluence</li><li>ClickUp</li>
     </ul>
     <h3 class="timeline__h">Como trabalho</h3>
     <p class="soft">Empatia, pensamento crítico, atenção aos detalhes, curiosidade e colaboração. Gosto de resolver problemas em equipe, com organização, comunicação clara e liderança quando o projeto pede.</p>
