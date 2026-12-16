@@ -193,7 +193,7 @@ def build_index():
     <h3>Experiência</h3>
     <ol>
       <li><time>2025 – hoje</time><div><b>UX/UI e Product Designer</b><span>Secretaria Nacional de Periferias, Ministério das Cidades</span><em>Design system, prototipação, UX research e testes de usabilidade</em></div></li>
-      <li><time>2022 – hoje</time><div><b>UX/UI e Product Designer</b><span>SUDEMA, Superintendência de Administração do Meio Ambiente da Paraíba</span><em>Design system, prototipação, UX research e testes de usabilidade</em></div></li>
+      <li><time>2023 – hoje</time><div><b>UX/UI e Product Designer</b><span>SUDEMA, Superintendência de Administração do Meio Ambiente da Paraíba</span><em>Design system, prototipação, UX research e testes de usabilidade</em></div></li>
       <li><time>2021 – 2022</time><div><b>Arquiteta e Urbanista</b><span>Noda Arquitetura</span><em>Projeto de arquitetura e design de interiores</em></div></li>
       <li><time>2020 – 2022</time><div><b>Arquiteta e Urbanista</b><span>Oficina Espacial</span><em>Gestão de projeto e projeto de arquitetura</em></div></li>
       <li><time>2019 – 2020</time><div><b>Designer Gráfica</b><span>Maquinaria</span><em>Direção de arte, conteúdo para redes sociais e mídias físicas</em></div></li>
