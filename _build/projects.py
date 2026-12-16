@@ -106,11 +106,16 @@ PROJECTS = {
 <p>O trabalho foi em ciclos curtos. Eu pedia uma mudança em texto ou mandava um print marcado, o Claude Code alterava o código, gerava uma prévia ou publicava, e eu conferia no computador e no celular antes do próximo pedido.</p>
 <p>Por baixo, o site é simples de manter: o conteúdo de todos os projetos fica num único arquivo, e um script gera as páginas a partir dele. Para trocar uma imagem ou um texto, basta pedir.</p>
 <h3>O que eu decidi</h3>
+<p>Toda a direção de design partiu de mim. A IA executava, e eu avaliava cada versão até ficar como eu queria.</p>
 <ul>
-  <li>Direção visual: fundo cinza-claro, texto preto, Bricolage Grotesque condensada nos títulos e um único azul reservado para elementos, nunca para texto.</li>
-  <li>Hierarquia e ritmo: o que entra em destaque, a ordem dos projetos e o que sai de cada página.</li>
-  <li>Detalhes de interação, como a órbita azul em volta da foto, que gira com o mouse no computador e com a rolagem no celular.</li>
-  <li>Todo o conteúdo: cada estudo de caso foi revisado frase por frase.</li>
+  <li><b>Hero:</b> meu nome em tamanho grande, ocupando a primeira tela, com a frase de apresentação e os botões alinhados pela base logo abaixo. Testei números, convites para rolar e outras composições até chegar nesse equilíbrio.</li>
+  <li><b>A foto e o anel:</b> a foto redonda à direita, com o topo alinhado ao nome, e uma órbita azul fina em volta, que passa por trás da imagem na parte de cima e pela frente na parte de baixo. No computador ela gira com o mouse; no celular, com a rolagem, e a foto fica um pouco maior.</li>
+  <li><b>Cores:</b> fundo cinza-claro, mais frio que bege, texto preto e um único azul, usado só em elementos, como linhas, círculos e a órbita, nunca em texto. O mesmo azul virou o ícone da aba, um R com a órbita.</li>
+  <li><b>Tipografia:</b> Bricolage Grotesque condensada e pesada nos títulos, escolhida entre algumas opções depois de descartar a primeira fonte, e Inter no texto corrido.</li>
+  <li><b>Faixa de palavras-chave:</b> uma faixa em movimento abaixo do hero, com as áreas em que trabalho em peso leve e círculos vazados em azul como separadores.</li>
+  <li><b>Texto fixo e imagem rolando:</b> nos sites do Mapa das Periferias e do LabRua, o texto fica fixo à esquerda enquanto a página inteira do site rola à direita, para mostrar a página completa sem cortar em vários prints.</li>
+  <li><b>Detalhes de navegação:</b> link discreto para o próximo projeto, com a seta aparecendo só no hover, e contato com fundo preto e só “Vamos conversar” em destaque.</li>
+  <li><b>Conteúdo:</b> a ordem dos projetos, o que entra em destaque e cada frase dos estudos de caso, revisada uma a uma.</li>
 </ul>
 """},
         {"title": "O que saiu errado e como ajustei", "html": """
@@ -118,10 +123,8 @@ PROJECTS = {
 <p>Ao resumir meus projetos, a IA escreveu com segurança coisas que não aconteceram, como uma funcionalidade dada como implementada que nunca foi ao ar, e deixou aparecer o nome de um cliente que não podia ser citado. Passei a revisar cada afirmação contra o que de fato foi feito. Foi a lição mais importante: a IA escreve bem, mas quem responde pelo conteúdo sou eu.</p>
 <h3>Imagens deformadas</h3>
 <p>No carrossel do Sudema+, as telas apareciam esticadas: o código forçava todas a ficar com a altura da mais comprida. Notei no print, apontei o problema e a correção passou a manter a proporção de cada imagem.</p>
-<h3>Tamanhos que não batiam</h3>
-<p>A primeira grade da página inicial alternava colunas de larguras diferentes, então as capas dos projetos saíam de tamanhos diferentes. Pedi que todas tivessem o mesmo tamanho, para nenhum projeto parecer menos importante.</p>
 <h3>Iterações que não funcionaram</h3>
-<p>No topo da página, testamos números grandes, um convite para rolar e botões em posições diferentes. Algumas versões eu descartei logo na prévia. A IA tornou barato testar, mas escolher continuou sendo trabalho de design.</p>
+<p>No topo da página, testamos números grandes, um convite para rolar e botões em posições diferentes. Descartei várias versões logo na prévia. A IA tornou barato testar, mas escolher continuou sendo trabalho de design.</p>
 """},
         {"title": "O que a IA fez bem", "html": """
 <ul>
