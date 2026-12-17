@@ -3,7 +3,7 @@
 from styleguides import STYLE_GUIDE_RANGOUT, STYLE_GUIDE_VITRA
 
 FEATURED = ["nos-perifericos", "design-system-sigma", "rangout", "cte"]
-MORE = ["vitra", "sudema-mais", "labrua", "mapa-das-periferias", "portfolio-ia"]
+MORE = ["universidade-nos", "vitra", "sudema-mais", "labrua", "mapa-das-periferias", "portfolio-ia"]
 
 PROJECTS = {
 
@@ -237,6 +237,98 @@ PROJECTS = {
                 ("np-cep-notebook.webp", "Notebook com a Busca CEP para TODOS mostrando três comunidades de João Pessoa e seus CEPs na coluna destacada"),
             ], "A busca no celular e no computador."),
          ]},
+    ],
+},
+
+# ————————————————————————————————————————————————————————————————
+"universidade-nos": {
+    "title": "Universidade Nós Periféricos",
+    "card_line": "Plataforma de cursos gratuitos e com certificado para lideranças e moradores das periferias.",
+    "client": "Secretaria Nacional de Periferias, Ministério das Cidades",
+    "summary": "Redesenho da Universidade Nós Periféricos, a plataforma de cursos gratuitos da Secretaria Nacional de Periferias: catálogo aberto, login simples, área do usuário e três mascotes que dão o tom da experiência.",
+    "lede": "A Universidade Nós Periféricos reúne programas de formação e cursos gratuitos para lideranças, agentes comunitários e moradores das periferias. Redesenhei a experiência para que qualquer pessoa conheça os cursos sem cadastro, entre com a mesma conta do Nós Periféricos e acompanhe o próprio progresso num só lugar.",
+    "tags": ["UX Research", "UX/UI Design", "Governo", "Web e mobile"],
+    "cover": "cover-universidade.webp",
+    "cover_alt": "Página inicial da Universidade Nós Periféricos no computador, com os três mascotes estudando numa mesa, e a página de um curso no celular",
+    "case_cover": "universidade-capa.webp",
+    "case_cover_alt": "Página inicial da Universidade Nós Periféricos no computador, com os três mascotes estudando numa mesa, e a página de um curso no celular",
+    "live": ("https://universidade.periferias.cidades.gov.br", "universidade.periferias.cidades.gov.br"),
+    "live_label": "Conheça a Universidade no ar",
+    "meta": [
+        ("Papel", "UX/UI Designer"),
+        ("Cliente", "Secretaria Nacional de Periferias"),
+        ("Ano", "2026"),
+        ("No ar", '<a href="https://universidade.periferias.cidades.gov.br" target="_blank" rel="noopener">universidade.periferias.cidades.gov.br</a>'),
+    ],
+    "resumo": [
+        ("Problema", "A versão anterior pedia login para abrir qualquer página, tinha um layout confuso, misturava termos em inglês e não seguia o design system do Nós Periféricos. Quem chegava não conseguia nem ver quais cursos existiam."),
+        ("Meu papel", "UX/UI Designer: pesquisa sobre a versão anterior, decisões de produto junto com os stakeholders, fluxos, telas web e mobile e a criação dos três mascotes da Universidade."),
+        ("Time", "Time de design, produto e desenvolvimento do Nós Periféricos e stakeholders da Secretaria Nacional de Periferias."),
+        ("Resultado", "Plataforma no ar, com 3.250 alunos inscritos, 1.309 certificados emitidos e 243 horas de conteúdo."),
+    ],
+    "blocks": [
+        {"title": "Contexto", "html": """
+<p>A Universidade Nós Periféricos é o espaço de aprendizagem do ecossistema Nós Periféricos, da Secretaria Nacional de Periferias. Ela reúne programas de formação, como o Periferia Sem Risco e o Periferia Pelas Mulheres, e cursos avulsos sobre temas como redução de riscos, clima, participação social e gestão de organizações da sociedade civil.</p>
+<p>O público é o mesmo da plataforma Nós Periféricos: lideranças comunitárias, agentes e moradores de favelas e comunidades urbanas, muitas vezes estudando pelo celular e com pouca familiaridade com ambientes de ensino on-line.</p>
+"""},
+        {"title": "O problema", "html": """
+<p>A primeira versão da Universidade funcionava, mas afastava justamente quem ela queria atrair:</p>
+<ul>
+  <li><b>Login obrigatório para tudo.</b> Nenhuma página abria sem cadastro, então a pessoa precisava criar conta antes de saber se havia algum curso que fizesse sentido para ela.</li>
+  <li><b>Layout confuso.</b> Cursos e programas apareciam misturados, com nomes e capas muito parecidos e sem nenhum tipo de agrupamento.</li>
+  <li><b>Palavras em inglês no meio da interface</b>, num produto feito para o público das periferias.</li>
+  <li><b>Fora do ecossistema.</b> A Universidade não seguia o design system do Nós Periféricos e parecia um sistema à parte.</li>
+</ul>
+"""},
+        {"title": "Pesquisa", "html": """
+<p>Para entender como era a experiência, fizemos entrevistas sobre a versão anterior e testes de usabilidade no Encontro das Periferias, em março de 2026. Foram 10 testes com lideranças comunitárias, pesquisadores, jovens, adultos e pessoas com mais de 50 anos, de usuários experientes a pessoas com baixa familiaridade digital. Os testes cobriram todos os produtos do ecossistema, então separei o que dizia respeito à Universidade:</p>
+<ul>
+  <li><b>Login confuso.</b> Todas as pessoas testadas tentaram digitar usuário e senha antes de entender que precisavam clicar no botão de entrar com a conta do Nós Periféricos. A cor do botão não ajudava.</li>
+  <li><b>Login duplicado.</b> Mesmo já logada no Nós Periféricos, a pessoa precisava informar e-mail e senha de novo na Universidade.</li>
+  <li><b>Chave de acesso.</b> A tela só informava se o curso pedia ou não uma chave, sem explicar o que ela era.</li>
+  <li><b>Termos em inglês</b> espalhados pela interface.</li>
+  <li><b>Cursos parecidos demais.</b> Nomes e identidade visual muito semelhantes, sem separação por similaridade.</li>
+</ul>
+<p>No relatório, a confusão no login e com as chaves de acesso da Universidade entrou entre os principais pontos de melhoria do ecossistema, e corrigir esse fluxo virou uma das prioridades.</p>
+"""},
+        {"title": "Decisões de design", "sticky_img": ("uni-home.webp", "Página inicial completa da Universidade Nós Periféricos: abertura com os mascotes, números, apresentação, diferença entre programa e curso, programas, cursos com inscrições abertas, seção 100% gratuito e certificado, como funciona, área do usuário, perguntas frequentes e formulário de suporte"), "html": """
+<p>As decisões foram tomadas junto com os stakeholders da Secretaria, a partir do que a pesquisa mostrou:</p>
+<ul>
+  <li><b>Página inicial e catálogo públicos.</b> Qualquer pessoa pode conhecer programas e cursos, carga horária e conteúdo sem cadastro. A conta só é pedida na hora de se inscrever.</li>
+  <li><b>Um fluxo de login só.</b> Para se inscrever, basta usar a mesma conta do Nós Periféricos, com um único botão "Área do Usuário" no topo e um caminho direto para criar conta quando a pessoa ainda não tem.</li>
+  <li><b>Programa ou curso, explicado.</b> Um comparativo lado a lado mostra a diferença: o programa é uma formação completa em módulos, com certificado por módulo; o curso é independente, mais curto e sem pré-requisitos. Programas e cursos ganharam seções e capas próprias.</li>
+  <li><b>Como funciona em quatro passos:</b> explore, inscreva-se, estude e certifique-se.</li>
+  <li><b>Tudo em português</b> e com linguagem simples.</li>
+  <li><b>Dentro do ecossistema.</b> A Universidade passou a seguir o design system do Nós Periféricos, com as mesmas cores, componentes e o rodapé com a faixa colorida.</li>
+  <li><b>Um layout mais interativo</b>, com balões de fala, cards coloridos e ilustrações, para conversar com o público em vez de parecer um sistema burocrático.</li>
+</ul>
+"""},
+        {"title": "Os mascotes", "html": """
+<p>Idealizei três mascotes para dar o tom da Universidade: jovens das periferias estudando juntos, que aparecem na abertura, na seção sobre o certificado e no suporte. Eles fazem o público se reconhecer na plataforma e deixam claro, logo na primeira tela, que aquele espaço foi feito para ele.</p>
+<p>Os balões ao redor da abertura trazem falas como "Terminei meu primeiro curso!" e "Aprendi aqui, ensinei lá na comunidade", reforçando a ideia de que o conhecimento volta para o território.</p>
+""",
+         "media": [
+            ("pair", [
+                ("uni-hero.webp", "Abertura da Universidade Nós Periféricos: título Acreditamos que o conhecimento transforma realidades, botão para acessar programas e cursos e os três mascotes estudando numa mesa, com balões de fala"),
+                ("uni-certificado.webp", "Seção 100% gratuito, 100% certificado, com um dos mascotes segurando um certificado"),
+            ], "Os mascotes na abertura e na seção sobre o certificado."),
+         ]},
+        {"title": "Área do usuário e sala de aula", "html": """
+<p>Depois da inscrição, a área do usuário reúne o que a pessoa precisa para continuar: programas e cursos em andamento, progresso de cada módulo, o próximo passo e os certificados para baixar. Módulos que dependem de outros aparecem bloqueados, com a explicação de quando serão liberados.</p>
+<p>Na sala de aula, o conteúdo do curso fica à esquerda, com o que já foi concluído marcado, e a aula à direita, com o critério para concluir, os materiais para baixar e o botão para ir para a próxima atividade. No celular, a mesma estrutura se reorganiza em uma coluna.</p>
+""",
+         "media": [
+            ("img", "uni-meus-cursos.webp", "Tela Meus cursos da área do usuário: resumo de cursos em andamento, concluídos e certificados, programa Periferia Sem Risco com o progresso de cada módulo e curso em andamento", "Área do usuário: progresso por módulo e próximo passo."),
+            ("img", "uni-aula.webp", "Tela de aula em vídeo: conteúdo do curso à esquerda com aulas concluídas, vídeo, critério de conclusão, materiais para baixar e botão para a próxima atividade", "Sala de aula com o conteúdo do curso sempre à vista."),
+            ("phones", [
+                ("uni-m-curso.webp", "Página de um curso no celular, com carga horária, certificado gratuito, formato on-line e botão de inscrição"),
+                ("uni-m-perfil.webp", "Área do usuário no celular, com saudação, resumo e progresso do programa"),
+                ("uni-m-conteudo.webp", "Conteúdo de um curso no celular, com progresso e módulos liberados em sequência"),
+            ], "As mesmas telas no celular. Arraste para o lado para ver todas."),
+         ]},
+        {"title": "Resultado", "html": """
+<p>A nova Universidade está no ar e soma 3.250 alunos inscritos, 1.309 certificados emitidos e 243 horas de conteúdo. A pessoa agora conhece os cursos antes de criar conta, entra com a mesma conta do Nós Periféricos e encontra tudo em português, num visual que conversa com o restante do ecossistema.</p>
+"""},
     ],
 },
 
