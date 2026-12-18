@@ -291,7 +291,7 @@ PROJECTS = {
 </ul>
 <p>No relatório, a confusão no login e com as chaves de acesso da Universidade entrou entre os principais pontos de melhoria do ecossistema, e corrigir esse fluxo virou uma das prioridades.</p>
 """},
-        {"title": "Decisões de design", "sticky_img": ("uni-home.webp", "Página inicial completa da Universidade Nós Periféricos: abertura com os mascotes, números, apresentação, diferença entre programa e curso, programas, cursos com inscrições abertas, seção 100% gratuito e certificado, como funciona, área do usuário, perguntas frequentes e formulário de suporte"), "html": """
+        {"title": "Decisões de design", "sticky_img": ("uni-home.webp", "Página inicial completa da Universidade Nós Periféricos: abertura com os mascotes, números, apresentação, diferença entre programa e curso, programas, cursos com inscrições abertas, seção 100% gratuito e certificado, como funciona, área do usuário, perguntas frequentes e formulário de suporte"), "sticky_img_mobile": ("uni-home-mobile.webp", "Página inicial completa da Universidade Nós Periféricos no celular, com as seções empilhadas em uma coluna e o menu recolhido"), "html": """
 <p>As decisões foram tomadas junto com os stakeholders da Secretaria, a partir do que a pesquisa mostrou:</p>
 <ul>
   <li><b>Página inicial e catálogo públicos.</b> Qualquer pessoa pode conhecer programas e cursos, carga horária e conteúdo sem cadastro. A conta só é pedida na hora de se inscrever.</li>
@@ -321,9 +321,15 @@ PROJECTS = {
             ("img", "uni-meus-cursos.webp", "Tela Meus cursos da área do usuário: resumo de cursos em andamento, concluídos e certificados, programa Periferia Sem Risco com o progresso de cada módulo e curso em andamento", "Área do usuário: progresso por módulo e próximo passo."),
             ("img", "uni-aula.webp", "Tela de aula em vídeo: conteúdo do curso à esquerda com aulas concluídas, vídeo, critério de conclusão, materiais para baixar e botão para a próxima atividade", "Sala de aula com o conteúdo do curso sempre à vista."),
             ("phones", [
+                ("uni-m-catalogo.webp", "Catálogo no celular, com abas Tudo, Programas e Cursos, botão de filtros e cards dos programas de formação"),
+                ("uni-m-filtros.webp", "Filtros do catálogo no celular, por tema, programa, carga horária, situação e nível, com os filtros ativos no topo"),
+                ("uni-m-programa.webp", "Página do programa Periferia Sem Risco no celular, com número de módulos, carga horária, certificado e botão para começar pelo Módulo 1"),
                 ("uni-m-curso.webp", "Página de um curso no celular, com carga horária, certificado gratuito, formato on-line e botão de inscrição"),
                 ("uni-m-perfil.webp", "Área do usuário no celular, com saudação, resumo e progresso do programa"),
+                ("uni-m-certificados.webp", "Aba Certificados no celular, com certificados para baixar em PDF ou compartilhar e o código de validação"),
                 ("uni-m-conteudo.webp", "Conteúdo de um curso no celular, com progresso e módulos liberados em sequência"),
+                ("uni-m-aula.webp", "Aula em vídeo no celular, com critério de conclusão e progresso do vídeo"),
+                ("uni-m-forum.webp", "Fórum de apresentação no celular, com o que falta para concluir a atividade e a lista de tópicos"),
             ], "As mesmas telas no celular. Arraste para o lado para ver todas."),
          ]},
         {"title": "Resultado", "html": """

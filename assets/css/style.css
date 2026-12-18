@@ -483,3 +483,11 @@ body { transition: background-color .3s, color .3s; }
 .resumo dd { margin: 0; color: var(--ink-2); }
 @media (max-width: 560px) { .resumo > div { grid-template-columns: 1fr; gap: 4px; } }
 @media (max-width: 380px) { .nav ul { gap: 10px; } .nav__right { gap: 10px; } .nav__name { font-size: 1rem; } .nav .wrap { gap: 10px; } }
+
+/* Alternar entre versão web e mobile na imagem fixa */
+.vtoggle { position: sticky; top: 84px; z-index: 3; display: flex; width: max-content; margin: 0 auto 16px; padding: 4px; gap: 4px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 8px 24px -12px rgba(0,0,0,.25); }
+.vtoggle__btn { font: inherit; font-size: var(--f-sm); padding: 8px 20px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; transition: background .2s, color .2s; }
+.vtoggle__btn[aria-pressed="true"] { background: var(--cobalt); color: #fff; }
+.vtoggle__btn:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+.pin__media--mobile { max-width: 390px; margin: 0 auto; border-radius: 32px; }
+.pin__media[hidden] { display: none; }

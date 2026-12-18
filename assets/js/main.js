@@ -178,3 +178,16 @@
   var ano = document.getElementById('ano');
   if (ano) ano.textContent = new Date().getFullYear();
 })();
+
+// Alternar imagem fixa entre web e mobile
+document.querySelectorAll('.pin__side').forEach(function (side) {
+  side.querySelectorAll('.vtoggle__btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var v = btn.getAttribute('data-v');
+      side.querySelectorAll('.vtoggle__btn').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      side.querySelectorAll('[data-view]').forEach(function (f) { f.hidden = f.getAttribute('data-view') !== v; });
+      var top = side.getBoundingClientRect().top;
+      if (top < 0) window.scrollBy(0, top - 90);
+    });
+  });
+});

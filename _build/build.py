@@ -286,8 +286,17 @@ def build_case(slug, nxt):
         media = "".join(render_media(m) for m in b.get("media", []))
         if b.get("sticky_img"):
             src, alt = b["sticky_img"]
+            if b.get("sticky_img_mobile"):
+                msrc, malt = b["sticky_img_mobile"]
+                side = ('<div class="pin__side"><div class="vtoggle" role="group" aria-label="Ver versão">'
+                        '<button type="button" class="vtoggle__btn" data-v="web" aria-pressed="true">Web</button>'
+                        '<button type="button" class="vtoggle__btn" data-v="mobile" aria-pressed="false">Mobile</button></div>'
+                        f'<figure class="pin__media" data-view="web"><img src="../assets/img/{src}" alt="{e(alt)}" loading="lazy"></figure>'
+                        f'<figure class="pin__media pin__media--mobile" data-view="mobile" hidden><img src="../assets/img/{msrc}" alt="{e(malt)}" loading="lazy"></figure></div>')
+            else:
+                side = f'<figure class="pin__media"><img src="../assets/img/{src}" alt="{e(alt)}" loading="lazy"></figure>'
             blocks.append(f'<section class="pin"><div class="pin__text"><h2>{e(b["title"])}</h2><div class="block__body">{b["html"]}</div></div>'
-                          f'<figure class="pin__media"><img src="../assets/img/{src}" alt="{e(alt)}" loading="lazy"></figure></section>{media}')
+                          f'{side}</section>{media}')
             continue
         blocks.append(f'<section class="block"><h2 data-reveal>{e(b["title"])}</h2><div class="block__body" data-reveal>{b["html"]}</div></section>{media}')
     n = PROJECTS[nxt]
