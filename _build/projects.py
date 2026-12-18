@@ -818,7 +818,7 @@ PROJECTS = {
         ("No ar", '<a href="https://labrua.org" target="_blank" rel="noopener">labrua.org</a>'),
     ],
     "blocks": [
-        {"title": "O projeto", "sticky_img": ("labrua-home.webp", "Página inicial completa do site do LabRua: abertura amarela, apresentação do laboratório, eixos de atuação, portfólio, diferenciais e contato"), "html": """
+        {"title": "O projeto", "sticky_img": ("labrua-home.webp", "Página inicial completa do site do LabRua: abertura amarela, apresentação do laboratório, eixos de atuação, portfólio, diferenciais e contato"), "sticky_img_mobile": ("labrua-home-mobile.webp", "Página inicial completa do site do LabRua no celular: abertura com a foto da rua, apresentação, eixos de atuação, o que fazemos, diferencial, contato e portfólio, em uma coluna"), "html": """
 <p>O LabRua trabalha com planejamento urbano, desenho urbano e regularização fundiária (REURB). O site precisava apresentar uma lista grande de serviços técnicos para prefeituras e comunidades sem perder a energia da marca.</p>
 <p>Esse é um projeto próximo da minha formação em Arquitetura e Urbanismo, o que ajudou a organizar os serviços pela forma como os clientes pensam neles.</p>
 """},
